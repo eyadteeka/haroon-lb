@@ -6,7 +6,7 @@ export function WhyHarounSection() {
   return (
     <section id="why" className="section" aria-labelledby="why-title">
       <Container>
-        <SectionHeading eyebrow="03 — ليش هارون" title={<span id="why-title">أربع أشياء تفرق فعلًا</span>} />
+        <SectionHeading eyebrow="03 — ليش هارون؟" title={<span id="why-title">أربع أشياء تفرق فعلًا</span>} />
         <div className="advantages-grid">
           {advantages.map((advantage) => (
             <article key={advantage.title} className="advantage-card">

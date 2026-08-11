@@ -230,12 +230,57 @@
   transform: translateY(-0.15rem);
 }
 
-.category-card svg {
-  inline-size: 3.75rem;
-  block-size: 3.75rem;
+.category-card__icon {
+  position: relative;
+  display: grid;
+  inline-size: 4rem;
+  block-size: 4rem;
+  place-items: center;
+  color: var(--color-petrol);
+  border: 1px solid rgba(20, 80, 92, 0.24);
+  background-color: rgba(20, 80, 92, 0.025);
+  background-image:
+    linear-gradient(rgba(20, 80, 92, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 80, 92, 0.09) 1px, transparent 1px);
+  background-size: 0.5rem 0.5rem;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
 }
 
-.category-card span {
+.category-card__icon::before,
+.category-card__icon::after {
+  position: absolute;
+  inline-size: 0.7rem;
+  block-size: 0.7rem;
+  content: "";
+  pointer-events: none;
+}
+
+.category-card__icon::before {
+  inset-block-start: -1px;
+  inset-inline-start: -1px;
+  border-block-start: 2px solid var(--color-petrol-light);
+  border-inline-start: 2px solid var(--color-petrol-light);
+}
+
+.category-card__icon::after {
+  inset-block-end: -1px;
+  inset-inline-end: -1px;
+  border-block-end: 2px solid var(--color-petrol-light);
+  border-inline-end: 2px solid var(--color-petrol-light);
+}
+
+.category-card__icon svg {
+  inline-size: 2.65rem;
+  block-size: 2.65rem;
+}
+
+.category-card:hover .category-card__icon {
+  border-color: rgba(20, 80, 92, 0.45);
+  background-color: rgba(20, 80, 92, 0.055);
+  transform: scale(1.035);
+}
+
+.category-card__label {
   color: var(--color-graphite);
   font-family: var(--font-heading);
   font-size: 0.78rem;
@@ -299,45 +344,6 @@
 
 .work-card .drawing {
   margin-block-end: 0.75rem;
-}
-
-.promise {
-  border: 1px solid rgba(58, 39, 8, 0.18);
-  background: var(--color-amber);
-  color: var(--color-amber-ink);
-  padding: clamp(1.3rem, 4vw, 1.9rem);
-}
-
-.promise__grid {
-  display: grid;
-  gap: 1.25rem;
-  align-items: start;
-}
-
-.promise h2 {
-  color: var(--color-amber-ink);
-}
-
-.promise .section-lede {
-  color: rgba(58, 39, 8, 0.78);
-}
-
-.promise ul {
-  display: grid;
-  gap: 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 0.9rem;
-}
-
-.promise li {
-  padding-block: 0.45rem;
-  border-block-end: 1px dashed rgba(58, 39, 8, 0.25);
-}
-
-.promise li:last-child {
-  border: 0;
 }
 
 .visit-grid {
@@ -436,8 +442,7 @@
 
 @media (min-width: 51.25rem) {
   .hero__grid,
-  .visit-grid,
-  .promise__grid {
+  .visit-grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   }
 

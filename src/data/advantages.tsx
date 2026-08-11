@@ -9,7 +9,7 @@ export type Advantage = {
 export const advantages: Advantage[] = [
   {
     title: 'تجهيز كامل',
-    description: 'البلاط والحوض والخلاط والإكسسوار وقطع السباكة — قائمة وحدة من مكان واحد.',
+    description: 'السيراميك، والحوض، والخلاط، والإكسسوارات، والأنابيب وملحقاتها — قائمة كاملة من مكان واحد.',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
         <rect x="6" y="6" width="12" height="12" rx="1.5" />
@@ -21,7 +21,7 @@ export const advantages: Advantage[] = [
   },
   {
     title: 'استبدال بعد التركيب',
-    description: 'ما ناسبك المقاس أو اللون عند التركيب؟ رجّعه واستبدله — بشرط تكون سليمة وغير مركّبة ومعها الفاتورة.',
+    description: 'ما عجبكش اللون أو المقاس؟ رجّعه أو استبدله، بشرط تكون القطعة سليمة وغير مركّبة ومعها الفاتورة.',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
         <path d="M32 20a12 12 0 1 1-4-9M28 4v8h-8" />
@@ -30,7 +30,7 @@ export const advantages: Advantage[] = [
   },
   {
     title: 'سعر مكتوب',
-    description: 'عرض سعر على ورقة قبل ما تقرر. للمقاولين والمهندسين: فاتورة منظّمة وحساب واضح.',
+    description: 'نعطوك عرض سعر مكتوب قبل ما تقرر. للمقاولين والمهندسين: فاتورة منظّمة وحساب واضح.',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
         <rect x="8" y="4" width="24" height="32" rx="2" />
@@ -40,7 +40,7 @@ export const advantages: Advantage[] = [
   },
   {
     title: 'نرشّح لك فني',
-    description: 'ما عندك سبّاك تثق فيه؟ نرشّح لك واحد نتعامل معه ونعرف شغله.',
+    description: 'ما عندكش فني تثق فيه؟ نرشحولك فني نتعاملوا معاه ونعرفوا شغله.',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
         <path d="m25 6 9 9-17 17-9 3 3-9L25 6ZM22 9l9 9" />

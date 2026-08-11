@@ -4,6 +4,7 @@ import App from './App'
 import './styles/tokens.css'
 import './styles/globals.css'
 import './styles/components.css'
+import './styles/exchange-promise.css'
 import './styles/sections.css'
 
 createRoot(document.getElementById('root')!).render(

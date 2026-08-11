@@ -67,21 +67,21 @@ export function HeroBathroomElevation({ className, ...props }: IllustrationProps
 
 export function ProductRangeDrawing({ className, ...props }: IllustrationProps) {
   return (
-    <svg className={className} viewBox="0 0 900 210" role="img" aria-label="رسم هندسي يمتد من مجموعة بلاط سيراميك إلى وصلة ماسورة" {...props}>
+    <svg className={className} viewBox="0 0 900 210" role="img" aria-label="رسم هندسي يمتد من السيراميك إلى الأنابيب وملحقاتها" {...props}>
       <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
         <g strokeWidth="1.4" transform="translate(716,52)">
           <rect x="24" y="0" width="118" height="72" rx="3" /><rect x="12" y="12" width="118" height="72" rx="3" /><rect x="0" y="24" width="118" height="72" rx="3" />
           <g strokeWidth=".6" opacity=".55"><path d="M0 48h118M0 72h118M39 24v72M79 24v72" /></g>
         </g>
-        <text x="836" y="176" fontFamily="IBM Plex Sans Arabic, Tahoma" fontSize="13" fill="currentColor" textAnchor="middle">بلاط 60×60</text>
+        <text x="836" y="176" fontFamily="IBM Plex Sans Arabic, Tahoma" fontSize="13" fill="currentColor" textAnchor="middle">سيراميك 60×60</text>
         <g strokeWidth="1.4" transform="translate(40,64)">
           <path d="M0 26h58M0 54h58" /><rect x="58" y="18" width="18" height="44" rx="2" /><path d="M76 26h22a14 14 0 0 1 14 14v20M76 54h22" /><rect x="84" y="60" width="44" height="18" rx="2" />
           <path d="M98 40h14" strokeWidth=".7" opacity=".55" strokeDasharray="3 3" /><path d="M0 26v28" strokeWidth=".7" opacity=".5" />
         </g>
-        <text x="118" y="176" fontFamily="IBM Plex Sans Arabic, Tahoma" fontSize="13" fill="currentColor" textAnchor="middle">وصلة ومواسير</text>
+        <text x="118" y="176" fontFamily="IBM Plex Sans Arabic, Tahoma" fontSize="13" fill="currentColor" textAnchor="middle">أنابيب وملحقاتها</text>
         <g strokeWidth=".8"><path d="M212 44v100M690 44v100M212 104h108M580 104h110M206 110l12-12M684 110l12-12" /></g>
       </g>
-      <text x="450" y="110" fontFamily="Noto Kufi Arabic, Tahoma" fontWeight="700" fontSize="22" fill="currentColor" textAnchor="middle">من البلاطة لآخر وصلة</text>
+      <text x="450" y="110" fontFamily="Noto Kufi Arabic, Tahoma" fontWeight="700" fontSize="22" fill="currentColor" textAnchor="middle">من التأسيس إلى التشطيب</text>
     </svg>
   )
 }
@@ -115,7 +115,7 @@ export function BathroomPlan({ className, ...props }: IllustrationProps) {
 
 export function KitchenElevation({ className, ...props }: IllustrationProps) {
   return (
-    <svg className={className} viewBox="0 0 300 230" role="img" aria-label="واجهة مطبخ مع حوض وخلاط وسيراميك حائط" {...props}>
+    <svg className={className} viewBox="0 0 300 230" role="img" aria-label="واجهة مطبخ مع حوض وخلاط وسيراميك للجدران" {...props}>
       <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
         <rect x="24" y="24" width="252" height="150" strokeWidth="1.6" />
         <g strokeWidth=".5" opacity=".3"><path d="M24 54h252M24 84h252M60 24v90M96 24v90M132 24v90M168 24v90M204 24v90M240 24v90" /></g>
@@ -137,7 +137,7 @@ export function KitchenElevation({ className, ...props }: IllustrationProps) {
 
 export function PatioPlan({ className, ...props }: IllustrationProps) {
   return (
-    <svg className={className} viewBox="0 0 300 230" role="img" aria-label="مسقط فناء منزل مبلّط" {...props}>
+    <svg className={className} viewBox="0 0 300 230" role="img" aria-label="مسقط فناء منزل مكسو بالسيراميك" {...props}>
       <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
         <rect x="24" y="24" width="252" height="150" strokeWidth="1.8" />
         <g strokeWidth=".5" opacity=".3"><path d="M24 54h252M24 84h252M24 114h252M24 144h252M56 24v150M88 24v150M120 24v150M152 24v150M184 24v150M216 24v150M248 24v150" /></g>

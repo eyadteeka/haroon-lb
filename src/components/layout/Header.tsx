@@ -7,9 +7,9 @@ import { MobileMenu } from './MobileMenu'
 
 const navigationItems = [
   { href: '#cats', id: 'cats', label: 'الأصناف' },
-  { href: '#why', id: 'why', label: 'ليش هارون' },
+  { href: '#why', id: 'why', label: 'ليش هارون؟' },
   { href: '#work', id: 'work', label: 'شغلنا' },
-  { href: '#visit', id: 'visit', label: 'زورنا' },
+  { href: '#visit', id: 'visit', label: 'زورونا' },
 ] as const
 
 export function Header() {

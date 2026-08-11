@@ -7,7 +7,7 @@ export function Footer() {
       <Container className="site-footer__content">
         <div>
           <strong>هارون</strong> — للسيراميك والمواد الصحية · {businessInfo.city}
-          <div className="site-footer__line">من البلاطة لآخر وصلة</div>
+          <div className="site-footer__line">من التأسيس إلى التشطيب</div>
         </div>
         <div className="site-footer__copyright">© ‏2026 — كل الحقوق محفوظة</div>
       </Container>

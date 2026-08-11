@@ -9,15 +9,21 @@ export function CategoriesSection() {
         <SectionHeading
           eyebrow="01 — الأصناف"
           title={<span id="categories-title">كل اللي يلزم البيت في محل واحد</span>}
-          description="من أول بلاطة الأرضية إلى آخر وصلة في الحمام. تجي بالمقاسات، ونجهّزلك القائمة كاملة."
+          description="من السيراميك إلى الأنابيب، أعطينا المقاسات ونجهزولك القائمة كاملة."
         />
         <div className="category-grid">
-          {categories.map((category) => (
-            <article key={category.id} className="category-card">
-              {category.icon}
-              <span>{category.title}</span>
-            </article>
-          ))}
+          {categories.map((category) => {
+            const Icon = category.icon
+
+            return (
+              <article key={category.id} className="category-card">
+                <span className="category-card__icon" aria-hidden="true">
+                  <Icon weight="thin" />
+                </span>
+                <span className="category-card__label">{category.title}</span>
+              </article>
+            )
+          })}
         </div>
       </Container>
     </section>

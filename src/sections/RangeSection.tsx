@@ -9,8 +9,8 @@ export function RangeSection() {
         <SectionHeading
           eyebrow="02 — المدى"
           align="center"
-          title={<span id="range-title">من البلاطة لآخر وصلة</span>}
-          description="ما تلف على محلين. اللي في الأرض واللي في الحيط واللي جوّه الحيط — كله عندنا."
+          title={<span id="range-title">من التأسيس إلى التشطيب</span>}
+          description="كل ما تحتاجه للتأسيس والتشطيب موجود عندنا: سيراميك، أدوات صحية، وأنابيب وملحقاتها."
         />
         <ProductRangeDrawing className="drawing range-drawing" />
       </Container>

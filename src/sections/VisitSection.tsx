@@ -7,9 +7,9 @@ import { SectionHeading } from '../components/ui/SectionHeading'
 export function VisitSection() {
   const rows: Array<{ label: string; value: ReactNode }> = [
     { label: 'المحل', value: businessInfo.name },
-    { label: 'الموقع', value: `${businessInfo.city} — ‏${businessInfo.streetPlaceholder}` },
+    { label: 'الموقع', value: `${businessInfo.location} — ${businessInfo.addressDetail}` },
     { label: 'الهاتف', value: <a href={businessInfo.phoneHref}>{businessInfo.phoneDisplay}</a> },
-    { label: 'واتساب', value: <a href={businessInfo.whatsappUrl}>نفس الرقم</a> },
+    { label: 'واتساب', value: <a href={businessInfo.whatsappUrl}>{businessInfo.phoneDisplay}</a> },
     { label: 'الدوام', value: businessInfo.hours },
     { label: 'الجمعة', value: businessInfo.fridayHours },
   ]
@@ -19,16 +19,16 @@ export function VisitSection() {
       <Container className="visit-grid">
         <div>
           <SectionHeading
-            eyebrow="05 — زورنا"
-            title={<span id="visit-title">تعال بالمقاسات، وخذ سعر مكتوب</span>}
-            description="جيب مقاسات الحمام أو المطبخ — ولو على ورقة — ونجهّزلك القائمة كاملة بالأسعار قبل ما تقرر أي شيء."
+            eyebrow="05 — زورونا"
+            title={<span id="visit-title">أعطينا المقاسات ونعطوك السعر المناسب</span>}
+            description="جيب مقاس الحمام أو المطبخ أو الحوش بالكامل، ونجهزولك فاتورة مبدئية بالسعر المناسب ليك."
           />
           <div className="contact-actions">
             <Button href={businessInfo.whatsappUrl} target="_blank" rel="noreferrer">
-              كلّمنا على واتساب
+              تواصل معنا عبر واتساب
             </Button>
             <Button href={businessInfo.phoneHref} variant="secondary">
-              اتصل بينا
+              اتصل بنا
             </Button>
           </div>
         </div>

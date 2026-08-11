@@ -11,17 +11,17 @@ export function HeroSection() {
         <div>
           <span className="section-tag hero__eyebrow">{businessInfo.location}</span>
           <h1 id="hero-title">
-            جهّز حمامك ومطبخك
+            جهّز حوشك
             <br />
             من مكان واحد
           </h1>
           <p className="hero__lede">
-            سيراميك، أحواض، خلاطات، إكسسوارات، ومستلزمات السباكة. تجي بالمقاسات، وتخرج بكل اللي يلزمك — بسعر مكتوب قبل ما تقرر.
+            سيراميك، أحواض، خلاطات، إكسسوارات، وأنابيب وملحقاتها. أعطينا المقاسات ونعطوك كل اللي تحتاجه بسعر مكتوب قبل ما تقرر.
           </p>
           <div className="hero__actions">
             <Button href={businessInfo.whatsappUrl} target="_blank" rel="noreferrer">
               <WhatsAppIcon aria-hidden="true" />
-              اطلب سعر على واتساب
+              اطلب السعر عبر واتساب
             </Button>
             <Button href="#cats" variant="secondary">
               شوف الأصناف

@@ -17,7 +17,7 @@ export function WorkSection() {
         <SectionHeading
           eyebrow="04 — شغلنا"
           title={<span id="work-title">حمام، مطبخ، وفناء</span>}
-          description="نفس المنطق في الثلاثة: مقاسات صحيحة، تناسق كامل، وقطع تكميلية ما تنساها إلا بعد ما توصل البيت."
+          description="نفس الفكرة في الثلاثة: مقاسات صح، تناسق كامل، وقطع تكميلية ما تنساهاش وقت تجهيز البيت."
         />
         <div className="work-grid">
           {workItems.map((item) => {
