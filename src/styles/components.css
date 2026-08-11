@@ -1,0 +1,191 @@
+.container {
+  inline-size: min(100% - 2.5rem, var(--container-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--space-xl);
+  border-block-end: 1px solid var(--line-soft);
+}
+
+.section--dark {
+  background-color: var(--color-petrol);
+  color: var(--color-sand);
+}
+
+.blueprint-grid {
+  background-color: var(--color-sand);
+  background-image:
+    linear-gradient(to right, var(--line-soft) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line-soft) 1px, transparent 1px),
+    linear-gradient(to right, rgba(20, 80, 92, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 80, 92, 0.05) 1px, transparent 1px);
+  background-size: 6.25rem 6.25rem, 6.25rem 6.25rem, 1.25rem 1.25rem, 1.25rem 1.25rem;
+}
+
+.blueprint-grid--dark {
+  background-color: var(--color-petrol);
+  background-image:
+    linear-gradient(to right, rgba(242, 239, 233, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 239, 233, 0.12) 1px, transparent 1px),
+    linear-gradient(to right, rgba(242, 239, 233, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 239, 233, 0.05) 1px, transparent 1px);
+  background-size: 6.25rem 6.25rem, 6.25rem 6.25rem, 1.25rem 1.25rem, 1.25rem 1.25rem;
+}
+
+.button {
+  display: inline-flex;
+  min-block-size: 2.9rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  padding-inline: 1.15rem;
+  font-family: var(--font-heading);
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-0.1rem);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  flex: 0 0 auto;
+}
+
+.button--primary {
+  background: var(--color-petrol);
+  color: var(--color-sand);
+}
+
+.button--primary:hover {
+  background: var(--color-petrol-deep);
+}
+
+.button--secondary {
+  border-color: var(--color-petrol);
+  background: transparent;
+  color: var(--color-petrol);
+}
+
+.button--secondary:hover {
+  background: rgba(20, 80, 92, 0.07);
+}
+
+.button--amber {
+  background: var(--color-amber);
+  color: var(--color-amber-ink);
+}
+
+.button--amber:hover {
+  background: #cc8e34;
+}
+
+.blueprint-frame {
+  position: relative;
+  border: 1px solid var(--line-strong);
+  background: var(--color-paper);
+  padding: clamp(0.75rem, 2vw, 1.125rem);
+}
+
+.blueprint-frame::before,
+.blueprint-frame::after {
+  position: absolute;
+  inline-size: 0.65rem;
+  block-size: 0.65rem;
+  border: 1px solid var(--color-petrol-light);
+  content: '';
+}
+
+.blueprint-frame::before {
+  inset-block-start: -1px;
+  inset-inline-end: -1px;
+  border-block-end: 0;
+  border-inline-start: 0;
+}
+
+.blueprint-frame::after {
+  inset-block-end: -1px;
+  inset-inline-start: -1px;
+  border-block-start: 0;
+  border-inline-end: 0;
+}
+
+.drawing {
+  inline-size: 100%;
+  block-size: auto;
+  color: var(--color-petrol);
+}
+
+.section-heading {
+  max-inline-size: 42rem;
+  margin-block-end: clamp(1.5rem, 3vw, 2.125rem);
+}
+
+.section-heading--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-tag {
+  display: inline-block;
+  margin-block-end: var(--space-sm);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.15rem 0.6rem;
+  color: var(--color-petrol-light);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  line-height: 1.55;
+}
+
+.section-heading h2,
+.promise h2 {
+  margin: 0;
+  color: var(--color-petrol);
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 3.6vw, 1.94rem);
+  line-height: 1.42;
+}
+
+.section-lede {
+  max-inline-size: 60ch;
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: clamp(0.94rem, 2vw, 0.98rem);
+}
+
+.section-heading--center .section-lede {
+  margin-inline: auto;
+}
+
+.section--dark .section-tag {
+  border-color: rgba(242, 239, 233, 0.25);
+  color: rgba(242, 239, 233, 0.72);
+}
+
+.section--dark .section-heading h2 {
+  color: var(--color-sand);
+}
+
+.section--dark .section-lede {
+  color: rgba(242, 239, 233, 0.72);
+}
+
+@media (min-width: 48rem) {
+  .container {
+    inline-size: min(100% - 3.5rem, var(--container-width));
+  }
+}
